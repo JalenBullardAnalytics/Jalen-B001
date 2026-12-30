@@ -3,7 +3,9 @@ Analytical and detail-oriented data analytics professional with a foundation in 
 I currently achieved a Bachelor of Arts in Computer Science at Florida International University in December 2026, while continuing to develop my technical capabilities in data analytics and business intelligence. I hold an Associate of Science in Computer Programming and Analysis from Miami Dade College and the Google Data Analytics Professional Certificate. My professional experience in AI data training and evaluation has further strengthened my skills in data validation, quality assessment, accuracy, and analytical problem-solving, allowing me to approach complex information with a structured and detail-oriented mindset.
 
 🌐 Core Competencies
+
 Data Analysis | Exploratory Data Analysis | Data Cleaning & Validation | Employment & Earnings Analysis | Customer Analytics | Customer Churn Analysis | KPI Development & Performance Tracking | SQL | Google BigQuery | Microsoft Excel | Tableau | Power BI | Dashboard Development | Data Visualization | Data Storytelling
 
 🎯 Value Proposition
+
 With a foundation in computer science and hands-on experience working with employment, earnings, and customer datasets, I bring a data-driven approach to identifying trends, evaluating patterns, and uncovering meaningful insights. I enjoy transforming raw data into actionable information that helps organizations understand performance, evaluate customer behavior, and make informed business decisions. I look forward to applying my analytical skills and technical knowledge to contribute to data analytics, business intelligence, and data-driven business initiatives.
