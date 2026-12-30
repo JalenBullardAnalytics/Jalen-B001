@@ -1,20 +1,9 @@
-Hi, I’m Jalen Bullard 👋
+Analytical and detail-oriented data analytics professional with a foundation in computer science and hands-on experience in data analysis, data visualization, and AI data training and evaluation. Through practical analytics projects, I have analyzed employment and earnings trends using Microsoft Excel and explored customer behavior and churn patterns through Tableau. Experienced in using SQL, Google BigQuery, Microsoft Excel, Tableau, and Power BI to work with datasets, identify trends, evaluate key performance indicators (KPIs), and translate data into meaningful insights that support informed business decisions. My analytical skill set includes data cleaning and validation, exploratory data analysis, customer analytics, trend analysis, KPI tracking, dashboard development, and data storytelling.
 
-📊 Junior Data Analyst with hands-on experience analyzing sales, profit, and regional performance using SQL and Excel. I focus on transforming raw data into clear insights and actionable business recommendations.
+I currently achieved a Bachelor of Arts in Computer Science at Florida International University in December 2026, while continuing to develop my technical capabilities in data analytics and business intelligence. I hold an Associate of Science in Computer Programming and Analysis from Miami Dade College and the Google Data Analytics Professional Certificate. My professional experience in AI data training and evaluation has further strengthened my skills in data validation, quality assessment, accuracy, and analytical problem-solving, allowing me to approach complex information with a structured and detail-oriented mindset.
 
-🔎 Core Skills
-- SQL (aggregation, filtering, grouping)
-- Excel / Google Sheets
-- Data Cleaning & Validation
-- Trend & Profitability Analysis
-- Dashboard & Executive Reporting
+🌐 Core Competencies
+Data Analysis | Exploratory Data Analysis | Data Cleaning & Validation | Employment & Earnings Analysis | Customer Analytics | Customer Churn Analysis | KPI Development & Performance Tracking | SQL | Google BigQuery | Microsoft Excel | Tableau | Power BI | Dashboard Development | Data Visualization | Data Storytelling
 
-📂 Featured Project
-🛒 Superstore Sales Performance Analysis  
-- Analyzed multi-year retail sales data to identify revenue trends, seasonal patterns, and underperforming regions  
-- Evaluated profitability by product category and region using SQL queries  
-- Delivered business-focused recommendations to improve margins and regional performance  
-
-📌 Tools: SQL • Excel • Google Sheets • PowerPoint • Tableau
-
-📧 Contact: jalenbullard2001@gmail.com
+🎯 Value Proposition
+With a foundation in computer science and hands-on experience working with employment, earnings, and customer datasets, I bring a data-driven approach to identifying trends, evaluating patterns, and uncovering meaningful insights. I enjoy transforming raw data into actionable information that helps organizations understand performance, evaluate customer behavior, and make informed business decisions. I look forward to applying my analytical skills and technical knowledge to contribute to data analytics, business intelligence, and data-driven business initiatives.
